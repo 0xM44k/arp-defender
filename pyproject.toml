@@ -1,0 +1,13 @@
+[project]
+name = "arp-defender"
+version = "1.0.0"
+description = "ARP binding monitor. Recommends isolating the offending MAC."
+requires-python = ">=3.11"
+
+authors = [{ name = "Maak" }]
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
